@@ -1,13 +1,13 @@
 # Global Settings
 desktop-color: "#000000"
 
-# ASCII Title - Pushed down to 150px to avoid GRUB version text
+# ASCII Title - Using your 1920x1080 GIMP export
 + image {
-    top = 150                # Moved from 50 to 150 to clear the top header
-    left = 50%-641           
-    width = 1283
-    height = 114
-    file = "ascii.png"
+    top = 0
+    left = 0
+    width = 100%
+    height = 100%
+    file = "grub_bg.png"
 }
 
 # Centered Boot Menu - Pushed down to 45%
