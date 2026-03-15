@@ -1,0 +1,40 @@
+# Global Settings
+desktop-color: "#000000"
+
+# ASCII Title - Pushed down to 150px to avoid GRUB version text
++ image {
+    top = 150                # Moved from 50 to 150 to clear the top header
+    left = 50%-641           
+    width = 1283
+    height = 114
+    file = "ascii.png"
+}
+
+# Centered Boot Menu - Pushed down to 45%
++ boot_menu {
+    top = 45%                # Moved down to accommodate the lower title
+    left = 50%-200           
+    width = 400
+    height = 400
+    
+    item_height = 32
+    item_spacing = 10
+    item_color = "#9AA0A6"
+    selected_item_color = "#00FF00"
+    
+    # Your working arrow cursor
+    selected_item_pixmap_style = "cursor_*.png"
+    item_padding_left = 40
+    font = "DejaVuSansMono 18"
+}
+
+# Instructions
++ label {
+    top = 90%
+    left = 0
+    width = 100%
+    align = "center"
+    color = "#00FF00"
+    text = "Use ↑ ↓ to navigate  |  ENTER to boot"
+    font = "DejaVuSansMono 14"
+}
